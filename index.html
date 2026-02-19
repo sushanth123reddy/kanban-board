@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Kandan Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>💰 Expense Kandan Board</h1>
+
+        <div class="form-section">
+            <input type="text" id="desc" placeholder="Expense Description">
+            <input type="number" id="amount" placeholder="Amount">
+            <select id="category">
+                <option value="To Pay">To Pay</option>
+                <option value="Paid">Paid</option>
+            </select>
+            <button onclick="addExpense()">Add Expense</button>
+        </div>
+
+        <div class="board">
+            <div class="column">
+                <h2>To Pay</h2>
+                <div id="toPayList" class="list"></div>
+            </div>
+
+            <div class="column">
+                <h2>Paid</h2>
+                <div id="paidList" class="list"></div>
+            </div>
+        </div>
+
+        <div class="total">
+            <h3>Total: ₹ <span id="totalAmount">0</span></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
